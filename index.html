@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="description" content="Tres héroes de cristal defienden un castillo hasta el alba." />
+    <title>Defensa del castillo</title>
+    <link rel="icon" href="data:," />
+    <style>html,body{background:#07070d;height:100%;margin:0;overflow:hidden}body{touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}#game{width:100vw;height:100dvh}#gira{color:#ffd75e;background:#05060e;place-content:center;justify-items:center;gap:24px;font:24px Uncial Antiqua,serif;display:none;position:fixed;inset:0}#gira svg{width:72px;animation:2.4s ease-in-out infinite girar}@keyframes girar{0%,20%{transform:rotate(0)}60%,to{transform:rotate(-90deg)}}@media (orientation:portrait) and (pointer:coarse){#gira{display:grid}}#game canvas{display:block}#carga{background:#05060e;place-items:center;display:grid;position:fixed;inset:0}#carga svg{width:88px;animation:1.6s ease-in-out infinite latir}@keyframes latir{50%{opacity:.35}}</style>
+    <script type="module" crossorigin src="./assets/index-BEOPVZrZ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C59SMtkt.css">
+  </head>
+  <body>
+    <div id="game"></div>
+    <div id="gira" role="alert">
+      <svg viewBox="0 0 40 72" fill="#1c2350" stroke="#ffd75e" stroke-width="3"><rect x="2" y="2" width="36" height="68" rx="6" /><path d="M15 62h10" /></svg>
+      Gira el móvil
+    </div>
+    <div id="carga" role="status" aria-label="Cargando">
+      <svg viewBox="-50 -50 100 100" stroke="#05060e" stroke-width="3" stroke-linejoin="round">
+        <circle r="48" fill="#59628c" />
+        <path fill="#ffd75e" d="M0 0 0-42 30-30ZM0 0 42 0 30 30ZM0 0 0 42-30 30ZM0 0-42 0-30-30Z" />
+        <path fill="#3f8cff" d="M0 0 30-30 42 0ZM0 0-30 30-42 0Z" />
+        <path fill="#ff4a55" d="M0 0 30 30 0 42Z" />
+        <path fill="#c08bff" d="M0 0-30-30 0-42Z" />
+        <circle r="9" fill="#fff8e4" />
+      </svg>
+    </div>
+  </body>
+</html>
