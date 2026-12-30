@@ -1,0 +1,17 @@
+{
+  "name": "Defensa del castillo",
+  "short_name": "Castillo",
+  "description": "Tres héroes de cristal defienden un castillo hasta el alba.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#05060e",
+  "theme_color": "#05060e",
+  "icons": [
+    { "src": "iconos/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "iconos/512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "iconos/512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
